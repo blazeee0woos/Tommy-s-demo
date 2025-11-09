@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+
+}
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden; 
+  }
+  
+  #lock-screen {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, #1a1a1a, #000);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    z-index: 9999;
+  }
+  
+  .lock-box {
+    text-align: center;
+  }
+  
+  #main-content {
+    display: none;
+    padding: 50px;
+    text-align: center;
+  }
+  
+
+  #lock-screen.fade-out {
+    opacity: 0;
+    transform: scale(1.1);
+    pointer-events: none;
+
+  }
+
+  input {
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    background: none;
+    margin-top: 2vh;
+  }
+
+  .password-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    margin-left: 10px;
+  }
+
+
+  #error {
+    margin-top: 1vh;
+
+  }
+  
+
+.the-menu-icon {
+    width: 40px;
+    height: 20px;
+    margin-top: 6vh;
+    margin-left: 6vh;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.music-note-icon {
+    width: 25px;
+    height: 25px;
+   
+}
+
+
+.the-relaxing-music {
+    width: 40px;
+    height: 40px;
+    border: #000 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    margin-top: 5vh;
+    margin-right: 6vh;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.div-the-menu-and-thelogo {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.the-relaxing-music:hover {
+    width: 50px;
+    height: 50px;
+    border: #000 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    margin-top: 5vh;
+    margin-right: 6vh;
+    cursor: pointer;
+}
+
+
+
+.main-heading {
+    font-size: 5vh;
+    letter-spacing: -1px;
+    font-weight: 500;
+}
+
+.div-the-main-page-stuff {
+    margin-left: 10vh;
+    margin-top: 15vh;
+}
+
+
+
+.highlight {
+  display: inline-block;
+  color: #4fc3f7;
+  font-weight: 600;
+  font-size: 45px;
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease,
+    color 0.6s ease,
+    font-family 0.6s ease;
+}
+
+/* ulos liukuva fade */
+.highlight.fade-out {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* sisään liukuva fade */
+.highlight.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.text-about {
+  margin-top: 4vh;
+  letter-spacing: -0.5px;
+
+}
+
+.div-about-the-heading-and-stuff {
+  display: flex;
+  justify-content: space-between;
+}
+
+.implemented-bbb {
+  text-align: right;
+  margin-right: 10vh;
+  margin-top: 2vh;
+  color: rgba(0, 0, 0, 0.362);
+}
+
+
+
+
+
+
+
+.container { background:white; padding:30px; border-radius:20px; width:450px; box-shadow:0 10px 30px rgba(0,0,0,0.1); }
+  select, textarea, button, input { width:100%; margin-top:10px; padding:12px; border-radius:8px; border:1px solid #ccc; font-size:15px; }
+  button { background:#000000; color:white; font-weight:bold; cursor:pointer; transition:0.3s; }
+  button:hover { background:#b1d7ff; }
+  #chatBox { display:none; flex-direction:column; gap:10px; margin-top:20px; }
+  #messages { max-height:400px; overflow-y:auto; }
+  .message { background:#e0f7fa; padding:10px; border-radius:10px; margin:5px 0; align-self:flex-start; }
+  .user { background:#d1c4e9; align-self:flex-end; }
+  #micBtn { background:#FF4081; }
+  #micBtn.active { background:#00BFA5; }
+  #progressBarContainer { width:100%; background:#ddd; border-radius:10px; height:15px; margin-top:10px; }
+  #progressBar { height:15px; width:0%; background:#007BFF; border-radius:10px; transition:width 0.5s ease; }
+
+body {
+  overflow-y: auto; /* mahdollistaa pystyscrollin */
+}
+
+
+
+.div-themain-therapy-box-orga {
+  display: flex;
+  justify-content: center;
+  margin-top: 12vh;
+}
+
+.container {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+}
+
+
+#startBtn {
+  margin-top: 3vh;
+  margin-bottom: 4vh;
+}
+
+.setup {
+  margin-top: 4vh;
+}
